@@ -3,7 +3,7 @@
   <h3>Desenvolvedora Backend | Software Engineer | Java & Microsserviços</h3>
   
   <p>
-    São Paulo, Brasil • 5 anos de experiência em desenvolvimento de software
+    São Paulo, Brasil • <!--XP_START-->5<!--XP_END--> anos de experiência em desenvolvimento de software
   </p>
 
   <a href="mailto:gi.souza03@gmail.com" target="_blank" rel="noopener noreferrer">
