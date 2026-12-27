@@ -1,0 +1,32 @@
+name: Atualizar anos de experiência
+
+on:
+  schedule:
+    # Roda às 03:00 UTC (00:00 no horário de Brasília) todo dia 16 de outubro
+    - cron: '0 3 16 10 *'
+  workflow_dispatch: # Permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Calcular e atualizar anos de experiência
+        run: python .github/scripts/update_xp.py
+
+      - name: Commit e Push das alterações
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza anos de experiência" && git push)
