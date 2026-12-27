@@ -20,7 +20,7 @@ jobs:
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&include_all_commits=true&count_private=true
-          path: output/github-stats.svg
+          path: github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Gerar Top Languages SVG
@@ -28,7 +28,7 @@ jobs:
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=7&theme=radical
-          path: output/top-langs.svg
+          path: top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit e push dos SVGs
@@ -36,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B output
-          git add output/github-stats.svg output/top-langs.svg
+          git add github-stats.svg top-langs.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza cards de estatísticas" && git push origin output --force)
