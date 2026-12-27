@@ -65,10 +65,10 @@ Desenvolvedora de Software com experiência em todo o ciclo de vida de desenvolv
 
 <div align="center">
   <a href="https://github.com/SouzaGiovanna" target="_blank" rel="noopener noreferrer">
-    <img height="175em" src="https://raw.githubusercontent.com/SouzaGiovanna/SouzaGiovanna/output/github-stats.svg" alt="GitHub Stats" />
+    <img height="175em" src="https://raw.githubusercontent.com/SouzaGiovanna/SouzaGiovanna/stats/github-stats.svg" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/SouzaGiovanna" target="_blank" rel="noopener noreferrer">
-    <img height="175em" src="https://raw.githubusercontent.com/SouzaGiovanna/SouzaGiovanna/output/top-langs.svg" alt="Top Languages" />
+    <img height="175em" src="https://raw.githubusercontent.com/SouzaGiovanna/SouzaGiovanna/stats/top-langs.svg" alt="Top Languages" />
   </a>
 </div>
 
